@@ -261,6 +261,11 @@
       "source": "/wp-sitemap.xml",
       "destination": "/sitemap.xml",
       "permanent": true
+    },
+    {
+      "source": "/sitemap-misc.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
     }
   ]
 }
